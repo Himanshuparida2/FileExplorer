@@ -114,5 +114,5 @@ g++ -std=c++17 -O2 -Wall file_explorer.cpp -o filexplorer
 **Himanshu Sekhar Parida**  
 B.Tech CSE | Full Stack Developer | Linux & Cloud Enthusiast  
 
-📧 *himanshu@example.com*  
-🔗 [GitHub](https://github.com/himanshu-parida) | [LinkedIn](https://linkedin.com/in/himanshu-parida)
+📧 *himanshuparida27@gmail.com*  
+🔗 [GitHub](https://github.com/himanshuparida2) | [LinkedIn](https://www.linkedin.com/in/himanshu-sekhar-parida)
